@@ -8,8 +8,8 @@
 https://mstdn.example.com/feed/v1.1/account/pooza
 ```
 
-この例では、 [[/entries/default|local.yaml#entriesdefault]] で設定したエントリー数（未指定時デフォルト）が使用される。  
-もしpoozaが実在しないアカウント（又は鍵アカウント）である場合は、404を返す。  
+この例では、 [[/entries/default|local.yaml#entriesdefault]] で設定したエントリー数が使用される。  
+もし `pooza` が実在しないアカウント（又は鍵アカウント）である場合は、404を返す。  
 また、出力されるフィードは、
 
 - ブースト
