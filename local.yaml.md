@@ -1,0 +1,40 @@
+以下、設定例。
+
+```
+root_url: https://mstdn.example.com/
+tz_offset: 9
+entries:
+  max: 200
+  default: 20
+slack:
+  hooks:
+    - https://hooks.slack.com/services/xxxxx
+    - https://discordapp.com/api/webhooks/xxxxx/slack
+    - https://mstdn.b-shock.org/webhook/v1.0/toot/xxxxx
+```
+
+以下、YPath表記。
+
+## /root_url
+
+インスタンスのルートURL。  
+省略した場合は設置環境から自動生成するが、正確でない場合が多いので、  
+本番環境では明示的な指定を推奨。
+
+## /tz_offset
+
+タイムゾーン。例えば `JST-9` なら `9` を指定。省略した場合は設置環境から自動生成する。  
+やむを得ない場合にのみ、明示的な指定を推奨。
+
+## /entries/max
+
+上限エントリー数。用途やサーバのスペックに合わせて。
+
+## /entries/default
+
+デフォルトエントリー数。
+
+## /slack/hooks/*
+
+例外発生時の通知先。Slackのwebhookと互換性のあるURLを列挙。（省略可）  
+拙作[tomato-toot](https://github.com/pooza/tomato-toot)のwebhookも利用可。
