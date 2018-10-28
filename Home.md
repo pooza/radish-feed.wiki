@@ -1,4 +1,4 @@
-MastodonトゥートのRSS 2.0フィードを出力。  
+MastodonトゥートのAtom 1.0フィードを出力。  
 MastodonからTwitterへの同期等に。
 
 ## Index
