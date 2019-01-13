@@ -9,7 +9,7 @@ https://mstdn.example.com/feed/v1.1/account/pooza
 ```
 
 この例では、 [[/entries/default|local.yaml#entriesdefault]] で設定したエントリー数が使用される。  
-もし `pooza` が実在しないアカウント（又は鍵アカウント）である場合は、404を返す。  
+もし `pooza` が実在しないアカウント（又は鍵アカウント、停止中のアカウント）である場合は、404を返す。  
 また、出力されるフィードは、
 
 - ブースト
@@ -26,6 +26,7 @@ https://mstdn.example.com/feed/v1.1/account/pooza
 
 - ブースト
 - 鍵アカウントからのもの
+- 停止中（無効）アカウントからのもの
 - 投稿のプライバシーが指定より低い（デフォルトでは「未収載」以下）
 
 であるトゥートを含まない。  
