@@ -9,7 +9,7 @@ https://mstdn.example.com/feed/v1.1/account/pooza
 ```
 
 この例では、 [[/entries/default|local.yaml#entriesdefault]] で設定したエントリー数が使用される。  
-もし `pooza` が実在しないアカウント（又は鍵アカウント、停止中のアカウント）である場合は、404を返す。  
+もし `pooza` が実在しないアカウント（又は鍵アカウント、停止中のアカウント）である場合は、 `404` を返す。  
 また、出力されるフィードは、
 
 - ブースト
@@ -38,7 +38,7 @@ https://mstdn.example.com/feed/v1.1/account/pooza
 
 リバースプロキシを設定しなければ一般ユーザーには公開されないが、
 プログラム名とバージョン情報だけを含んだ、簡単なXML文書を出力する。  
-また、DBへの接続を行い、失敗した時は500を返す。
+また、DBへの接続を行い、失敗した時は `500` を返す。
 
 設置先サーバにcurlがインストールされているなら、以下実行。
 
@@ -59,4 +59,4 @@ Server: thin
 <?xml version='1.0' encoding='UTF-8'?><result><status>200</status><message>toot-feed 0.3.0</message></result>
 ```
 
-監視用途を想定。200を返すことを監視するとよいと思う。
+監視用途を想定。 `200` を返すことを監視するとよいと思う。
