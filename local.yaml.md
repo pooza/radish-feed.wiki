@@ -37,7 +37,8 @@ slack:
 
 ## /postgres/dsn
 
-PostgreSQLへの接続情報を、DSN（URL）形式で記述。
+PostgreSQLへの接続情報を、DSN（URL）形式で記述。  
+`postgres://ユーザー名:パスワード@ホスト名:ボート番号/データベース名`
 
 ## /slack/hooks/*
 
