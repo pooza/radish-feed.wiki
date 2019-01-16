@@ -2,7 +2,6 @@
 
 ```
 root_url: https://mstdn.example.com/
-tz_offset: 9
 entries:
   max: 200
   default: 20
