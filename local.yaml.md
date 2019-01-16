@@ -6,6 +6,8 @@ tz_offset: 9
 entries:
   max: 200
   default: 20
+postgres:
+  dsn: postgres://postgres:password@localhost:5432
 slack:
   hooks:
     - https://hooks.slack.com/services/xxxxx
@@ -33,6 +35,10 @@ slack:
 ## /entries/default
 
 デフォルトエントリー数。未指定時は100がデフォルト。
+
+## /postgres/dsn
+
+PostgreSQLへの接続情報を、DSN（URL）形式で記述。
 
 ## /slack/hooks/*
 
