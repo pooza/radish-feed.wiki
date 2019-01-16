@@ -7,7 +7,7 @@ entries:
   max: 200
   default: 20
 postgres:
-  dsn: postgres://postgres:password@localhost:5432
+  dsn: postgres://postgres:password@localhost:5432/mastodon
 slack:
   hooks:
     - https://hooks.slack.com/services/xxxxx
