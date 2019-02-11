@@ -44,3 +44,4 @@ PostgreSQLへの接続情報を、DSN（URL）形式で記述。
 
 例外発生時の通知先。Slackのwebhookと互換性のあるURLを列挙。（省略可）  
 拙作[モロヘイヤ](https://github.com/pooza/mulukhiya-toot-proxy)のwebhookも利用可。
+Discordの場合は、末尾に `/slack` を加えることをお忘れなく。
