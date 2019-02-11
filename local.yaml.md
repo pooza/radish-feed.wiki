@@ -11,7 +11,7 @@ slack:
   hooks:
     - https://hooks.slack.com/services/xxxxx
     - https://discordapp.com/api/webhooks/xxxxx/slack
-    - https://mstdn.b-shock.org/webhook/v1.0/toot/xxxxx
+    - https://mstdn.example.com/mulukhiya/webhook/xxxx
 ```
 
 以下、YPath表記。
@@ -43,4 +43,4 @@ PostgreSQLへの接続情報を、DSN（URL）形式で記述。
 ## /slack/hooks/*
 
 例外発生時の通知先。Slackのwebhookと互換性のあるURLを列挙。（省略可）  
-拙作[tomato-toot](https://github.com/pooza/tomato-toot)のwebhookも利用可。
+拙作[モロヘイヤ](https://github.com/pooza/mulukhiya-toot-proxy)のwebhookも利用可。
