@@ -1,5 +1,5 @@
 MastodonトゥートのAtom 1.0フィードを出力。  
-MastodonからTwitterへの同期等に。
+Twitter対応の機能は廃止しました。
 
 ## Index
 - [[動作環境]]
