@@ -4,7 +4,6 @@
 root_url: https://mstdn.example.com/
 entries:
   max: 200
-  default: 20
 postgres:
   dsn: postgres://postgres:password@localhost:5432/mastodon
 slack:
@@ -12,6 +11,11 @@ slack:
     - https://hooks.slack.com/services/xxxxx
     - https://discordapp.com/api/webhooks/xxxxx/slack
     - https://mstdn.example.com/mulukhiya/webhook/xxxx
+tag:
+  cacheable:
+    - precure_fun
+feed:
+  minutes: 10
 ```
 
 以下、YPath表記。
@@ -31,10 +35,6 @@ slack:
 
 上限エントリー数。用途やサーバのスペックに合わせて。未指定時は`100`がデフォルト。
 
-## /entries/default
-
-デフォルトエントリー数。未指定時は`20`がデフォルト。
-
 ## /postgres/dsn
 
 PostgreSQLへの接続情報を、DSN（URL）形式で記述。  
@@ -45,3 +45,14 @@ PostgreSQLへの接続情報を、DSN（URL）形式で記述。
 例外発生時の通知先。Slackのwebhookと互換性のあるURLを列挙。（省略可）  
 拙作[モロヘイヤ](https://github.com/pooza/mulukhiya-toot-proxy)のwebhookも利用可。
 Discordの場合は、末尾に `/slack` を加えることをお忘れなく。
+
+## /tag/cacheable
+
+`rake build` 時にキャッシュ生成を行う対象のハッシュタグ。
+インスタンスのデフォルトハッシュタグと、利用頻度の高いタグを厳選して、列挙指定。
+
+## /feed/minutes
+
+キャッシュの有効期限を分単位で。
+cronの実行間隔より、若干大きな値を指定。
+cronの実行が5分ごとなら、 `10` ぐらいが適当と思われる。
